@@ -1,0 +1,382 @@
+{
+  "source": "https://cers2026.s1.matrix-test.com/employers/",
+  "assets": [
+    {
+      "source": "https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&family=Montserrat:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap",
+      "local": "/assets/mirror/ad3c5a0e0223345b44fe.css",
+      "mime": "text/css; charset=utf-8",
+      "bytes": 14853
+    },
+    {
+      "source": "https://fonts.gstatic.com/s/comfortaa/v47/1PtCg8LJRfWJmhDAuUsSQamb1W0lwk4S4WjMXL830efAesmwYSFoxBEC_I2udQ.woff2",
+      "local": "/assets/mirror/0bf2426ed4514549a7a3.woff2",
+      "mime": "font/woff2",
+      "bytes": 11420
+    },
+    {
+      "source": "https://fonts.gstatic.com/s/comfortaa/v47/1PtCg8LJRfWJmhDAuUsSQamb1W0lwk4S4WjMXL830efAesmwYSFoxBEL_I2udQ.woff2",
+      "local": "/assets/mirror/73ab238891def2d4dbdc.woff2",
+      "mime": "font/woff2",
+      "bytes": 13684
+    },
+    {
+      "source": "https://fonts.gstatic.com/s/comfortaa/v47/1PtCg8LJRfWJmhDAuUsSQamb1W0lwk4S4WjMXL830efAesmwYSFoxBEM_I2udQ.woff2",
+      "local": "/assets/mirror/900be9366a1c04e17617.woff2",
+      "mime": "font/woff2",
+      "bytes": 10104
+    },
+    {
+      "source": "https://fonts.gstatic.com/s/comfortaa/v47/1PtCg8LJRfWJmhDAuUsSQamb1W0lwk4S4WjMXL830efAesmwYSFoxBEA_I2udQ.woff2",
+      "local": "/assets/mirror/41e0737dc6a496bdf8d6.woff2",
+      "mime": "font/woff2",
+      "bytes": 7636
+    },
+    {
+      "source": "https://fonts.gstatic.com/s/comfortaa/v47/1PtCg8LJRfWJmhDAuUsSQamb1W0lwk4S4WjMXL830efAesmwYSFoxBEB_I2udQ.woff2",
+      "local": "/assets/mirror/b009ff199d0c0fc8bf1f.woff2",
+      "mime": "font/woff2",
+      "bytes": 18952
+    },
+    {
+      "source": "https://fonts.gstatic.com/s/comfortaa/v47/1PtCg8LJRfWJmhDAuUsSQamb1W0lwk4S4WjMXL830efAesmwYSFoxBEP_I0.woff2",
+      "local": "/assets/mirror/ac206f07d9be9497ca9d.woff2",
+      "mime": "font/woff2",
+      "bytes": 22984
+    },
+    {
+      "source": "https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq6R9WXV0poK5.woff2",
+      "local": "/assets/mirror/691552516aba87e7378c.woff2",
+      "mime": "font/woff2",
+      "bytes": 12192
+    },
+    {
+      "source": "https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq6R9WXx0poK5.woff2",
+      "local": "/assets/mirror/b448bcbf5477de0da227.woff2",
+      "mime": "font/woff2",
+      "bytes": 11324
+    },
+    {
+      "source": "https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq6R9WXd0poK5.woff2",
+      "local": "/assets/mirror/1efab794868b8438cb0d.woff2",
+      "mime": "font/woff2",
+      "bytes": 8012
+    },
+    {
+      "source": "https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq6R9WXZ0poK5.woff2",
+      "local": "/assets/mirror/326bae46e6496e82b3ed.woff2",
+      "mime": "font/woff2",
+      "bytes": 33704
+    },
+    {
+      "source": "https://fonts.gstatic.com/s/montserrat/v31/JTUFjIg1_i6t8kCHKm459Wx7xQYXK0vOoz6jq6R9WXh0pg.woff2",
+      "local": "/assets/mirror/d946ecc5af7b794f16c8.woff2",
+      "mime": "font/woff2",
+      "bytes": 19260
+    },
+    {
+      "source": "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459WRhyzbi.woff2",
+      "local": "/assets/mirror/146f3021cd2f29601e2c.woff2",
+      "mime": "font/woff2",
+      "bytes": 26368
+    },
+    {
+      "source": "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459W1hyzbi.woff2",
+      "local": "/assets/mirror/d786a4e09dec8c8f8f72.woff2",
+      "mime": "font/woff2",
+      "bytes": 23828
+    },
+    {
+      "source": "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459WZhyzbi.woff2",
+      "local": "/assets/mirror/17446c0dad4ed872b2a7.woff2",
+      "mime": "font/woff2",
+      "bytes": 12928
+    },
+    {
+      "source": "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459Wdhyzbi.woff2",
+      "local": "/assets/mirror/e4fe21c0cb9523a110f5.woff2",
+      "mime": "font/woff2",
+      "bytes": 70688
+    },
+    {
+      "source": "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459Wlhyw.woff2",
+      "local": "/assets/mirror/3dac51d0c0ab812ae36e.woff2",
+      "mime": "font/woff2",
+      "bytes": 37956
+    },
+    {
+      "source": "https://fonts.gstatic.com/s/publicsans/v21/ijwTs572Xtc6ZYQws9YVwnNDTJPax9k0.woff2",
+      "local": "/assets/mirror/33c99db51e764b795052.woff2",
+      "mime": "font/woff2",
+      "bytes": 8408
+    },
+    {
+      "source": "https://fonts.gstatic.com/s/publicsans/v21/ijwTs572Xtc6ZYQws9YVwnNDTJLax9k0.woff2",
+      "local": "/assets/mirror/55b0719732a59dd196fc.woff2",
+      "mime": "font/woff2",
+      "bytes": 19312
+    },
+    {
+      "source": "https://fonts.gstatic.com/s/publicsans/v21/ijwTs572Xtc6ZYQws9YVwnNDTJzaxw.woff2",
+      "local": "/assets/mirror/75c89726bfda7f9b1b12.woff2",
+      "mime": "font/woff2",
+      "bytes": 28292
+    },
+    {
+      "source": "https://fonts.gstatic.com/s/publicsans/v21/ijwRs572Xtc6ZYQws9YVwnNJfJ7Cww.woff2",
+      "local": "/assets/mirror/15b185cc546696618967.woff2",
+      "mime": "font/woff2",
+      "bytes": 7716
+    },
+    {
+      "source": "https://fonts.gstatic.com/s/publicsans/v21/ijwRs572Xtc6ZYQws9YVwnNIfJ7Cww.woff2",
+      "local": "/assets/mirror/d0ac14fba09f168db594.woff2",
+      "mime": "font/woff2",
+      "bytes": 18472
+    },
+    {
+      "source": "https://fonts.gstatic.com/s/publicsans/v21/ijwRs572Xtc6ZYQws9YVwnNGfJ4.woff2",
+      "local": "/assets/mirror/9f34cd998114a7168b85.woff2",
+      "mime": "font/woff2",
+      "bytes": 26832
+    },
+    {
+      "source": "https://cers2026.s1.matrix-test.com/wp-content/themes/matrix-starter/dist/app.css?ver=1793208334.1796032776",
+      "local": "/assets/mirror/b8afa9de9f7be8cc3a28.css",
+      "mime": "text/css",
+      "bytes": 700317
+    },
+    {
+      "source": "https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap",
+      "local": "/assets/mirror/ab495662f6f591c13c78.css",
+      "mime": "text/css; charset=utf-8",
+      "bytes": 16562
+    },
+    {
+      "source": "https://cers2026.s1.matrix-test.com/wp-content/themes/matrix-starter/dist/58fb9151c57e59668f17.ttf",
+      "local": "/assets/mirror/9eb7efb4063de7839571.ttf",
+      "mime": "font/ttf",
+      "bytes": 56676
+    },
+    {
+      "source": "https://cers2026.s1.matrix-test.com/wp-content/themes/matrix-starter/dist/0a910c0b9d50be6aa3dc.ttf",
+      "local": "/assets/mirror/87fd267819da8cf3f94d.ttf",
+      "mime": "font/ttf",
+      "bytes": 55980
+    },
+    {
+      "source": "https://cers2026.s1.matrix-test.com/wp-content/themes/matrix-starter/dist/108854bb27dee2dce854.ttf",
+      "local": "/assets/mirror/6341de7654204cc29538.ttf",
+      "mime": "font/ttf",
+      "bytes": 45744
+    },
+    {
+      "source": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css",
+      "local": "/assets/mirror/dbe397d0d04e2b3f601e.css",
+      "mime": "text/css; charset=utf-8",
+      "bytes": 102831
+    },
+    {
+      "source": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/webfonts/fa-brands-400.woff2",
+      "local": "/assets/mirror/3a76efcf2ba7820d31bf.woff2",
+      "mime": "application/octet-stream; charset=utf-8",
+      "bytes": 117372
+    },
+    {
+      "source": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/webfonts/fa-brands-400.ttf",
+      "local": "/assets/mirror/e9e7f2d9d35309e914f2.ttf",
+      "mime": "application/octet-stream; charset=utf-8",
+      "bytes": 207972
+    },
+    {
+      "source": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/webfonts/fa-regular-400.woff2",
+      "local": "/assets/mirror/223f269f4e7d6a4b3725.woff2",
+      "mime": "application/octet-stream; charset=utf-8",
+      "bytes": 25452
+    },
+    {
+      "source": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/webfonts/fa-regular-400.ttf",
+      "local": "/assets/mirror/86730b434c2bfc1a7b57.ttf",
+      "mime": "application/octet-stream; charset=utf-8",
+      "bytes": 68004
+    },
+    {
+      "source": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/webfonts/fa-solid-900.woff2",
+      "local": "/assets/mirror/5504655c1cbcf887a7ce.woff2",
+      "mime": "application/octet-stream; charset=utf-8",
+      "bytes": 156496
+    },
+    {
+      "source": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/webfonts/fa-solid-900.ttf",
+      "local": "/assets/mirror/075ba5aaaf6f68c01414.ttf",
+      "mime": "application/octet-stream; charset=utf-8",
+      "bytes": 419720
+    },
+    {
+      "source": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/webfonts/fa-v4compatibility.woff2",
+      "local": "/assets/mirror/d922a440640c1c8cef70.woff2",
+      "mime": "application/octet-stream; charset=utf-8",
+      "bytes": 4792
+    },
+    {
+      "source": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/webfonts/fa-v4compatibility.ttf",
+      "local": "/assets/mirror/eafeebad12639bd13a12.ttf",
+      "mime": "application/octet-stream; charset=utf-8",
+      "bytes": 10832
+    },
+    {
+      "source": "https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css?ver=1.8.1",
+      "local": "/assets/mirror/e531de43e638391203d7.css",
+      "mime": "text/css; charset=utf-8",
+      "bytes": 1776
+    },
+    {
+      "source": "https://cers2026.s1.matrix-test.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1.1790258166",
+      "local": "/assets/mirror/9dbe1f503f54088e0200.js",
+      "mime": "text/javascript",
+      "bytes": 87553
+    },
+    {
+      "source": "https://cers2026.s1.matrix-test.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1.1790258166",
+      "local": "/assets/mirror/345caee3a22a8d09ec8c.js",
+      "mime": "text/javascript",
+      "bytes": 13577
+    },
+    {
+      "source": "https://cers2026.s1.matrix-test.com/wp-content/uploads/2026/10/cers-favicon-150x150.png?ver=1791985966",
+      "local": "/assets/mirror/318a9be3c1e02aeb583b.png",
+      "mime": "image/png",
+      "bytes": 12885
+    },
+    {
+      "source": "https://cers2026.s1.matrix-test.com/wp-content/uploads/2026/10/cers-favicon-300x300.png?ver=1791985966",
+      "local": "/assets/mirror/4041c4d8b8c879efaef0.png",
+      "mime": "image/png",
+      "bytes": 58289
+    },
+    {
+      "source": "https://cers2026.s1.matrix-test.com/wp-content/uploads/2026/09/cers-logo.png?ver=1788949910",
+      "local": "/assets/mirror/82ccfc79c5c52a73b5f0.png",
+      "mime": "image/png",
+      "bytes": 22490
+    },
+    {
+      "source": "https://cers2026.s1.matrix-test.com/wp-content/uploads/2026/10/construction-1600x900.jpg?ver=1792499905",
+      "local": "/assets/mirror/8a57a02cb0d0c69ef84d.jpg",
+      "mime": "image/jpeg",
+      "bytes": 122118
+    },
+    {
+      "source": "https://cers2026.s1.matrix-test.com/wp-content/uploads/2026/10/construction-1280x800.jpg?ver=1792499905",
+      "local": "/assets/mirror/d8c081cca6f84217246e.jpg",
+      "mime": "image/jpeg",
+      "bytes": 96248
+    },
+    {
+      "source": "https://cers2026.s1.matrix-test.com/wp-content/uploads/2026/10/cers_icon_construction_circle.svg?ver=1793274097",
+      "local": "/assets/mirror/888b5a8089e468bd2c19.svg",
+      "mime": "image/svg+xml",
+      "bytes": 2274
+    },
+    {
+      "source": "https://cers2026.s1.matrix-test.com/wp-content/uploads/2026/10/cers_icon_employer_circle.svg?ver=1792748308",
+      "local": "/assets/mirror/e1bcd043e1b1f852ac1b.svg",
+      "mime": "image/svg+xml",
+      "bytes": 978
+    },
+    {
+      "source": "https://cers2026.s1.matrix-test.com/wp-content/uploads/2026/10/cers_icon_retirement_circle.svg?ver=1793180175",
+      "local": "/assets/mirror/d574f3d5714e97e27a77.svg",
+      "mime": "image/svg+xml",
+      "bytes": 816
+    },
+    {
+      "source": "https://cers2026.s1.matrix-test.com/wp-content/uploads/2026/10/07_Long_term_outcomes.svg?ver=1793186362",
+      "local": "/assets/mirror/3f07a10153632c8c1e6a.svg",
+      "mime": "image/svg+xml",
+      "bytes": 1097
+    },
+    {
+      "source": "https://cers2026.s1.matrix-test.com/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2.1790258166",
+      "local": "/assets/mirror/8aa5299c9fb30cc1dc50.js",
+      "mime": "text/javascript",
+      "bytes": 18674
+    },
+    {
+      "source": "https://cers2026.s1.matrix-test.com/wp-includes/js/jquery/ui/mouse.min.js?ver=1.14.2.1790258166",
+      "local": "/assets/mirror/5cd10f6f2e4e3b196a49.js",
+      "mime": "text/javascript",
+      "bytes": 3297
+    },
+    {
+      "source": "https://cers2026.s1.matrix-test.com/wp-includes/js/jquery/ui/draggable.min.js?ver=1.14.2.1790258166",
+      "local": "/assets/mirror/79ca046ca7dfc9ff031c.js",
+      "mime": "text/javascript",
+      "bytes": 18374
+    },
+    {
+      "source": "https://cers2026.s1.matrix-test.com/wp-content/themes/matrix-starter/dist/app.js?ver=1.0.0.1788967603",
+      "local": "/assets/mirror/1fa1812121b2337fa20b.js",
+      "mime": "text/javascript",
+      "bytes": 2567
+    },
+    {
+      "source": "https://cdn.jsdelivr.net/npm/@alpinejs/intersect@3.x.x/dist/cdn.min.js",
+      "local": "/assets/mirror/175c79e30d5209fffc9a.js",
+      "mime": "application/javascript; charset=utf-8",
+      "bytes": 2002
+    },
+    {
+      "source": "https://cers2026.s1.matrix-test.com/wp-content/themes/matrix-starter/assets/js/news-listing.js?ver=1790603046.1790603046",
+      "local": "/assets/mirror/68fa54ecd73ca7fab885.js",
+      "mime": "text/javascript",
+      "bytes": 3782
+    },
+    {
+      "source": "https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js",
+      "local": "/assets/mirror/17acddb863b2d1a55df2.js",
+      "mime": "application/javascript; charset=utf-8",
+      "bytes": 55935
+    },
+    {
+      "source": "https://cers2026.s1.matrix-test.com/wp-content/themes/matrix-starter/assets/js/pace-counters.js?ver=1790258165.1790258165",
+      "local": "/assets/mirror/5eb47a4f8e12a7367140.js",
+      "mime": "text/javascript",
+      "bytes": 2604
+    },
+    {
+      "source": "https://cers2026.s1.matrix-test.com/wp-content/themes/matrix-starter/inc/forms/js/forms.js?ver=1790258165.1790258165",
+      "local": "/assets/mirror/a42da4b7aaec600dc480.js",
+      "mime": "text/javascript",
+      "bytes": 15503
+    },
+    {
+      "source": "https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js?ver=1.8.1",
+      "local": "/assets/mirror/a8093e5488c1ebaf6208.js",
+      "mime": "application/javascript; charset=utf-8",
+      "bytes": 42863
+    },
+    {
+      "source": "https://cdnjs.cloudflare.com/ajax/libs/headroom/0.12.0/headroom.min.js?ver=0.12.0",
+      "local": "/assets/mirror/59ae5eb34a56214a7c68.js",
+      "mime": "application/javascript; charset=utf-8",
+      "bytes": 4569
+    },
+    {
+      "source": "https://cers2026.s1.matrix-test.com/wp-content/uploads/2026/10/construction-1920x1080.jpg?ver=1792499905",
+      "local": "/assets/mirror/ee3f129cdea61c3924aa.jpg",
+      "mime": "image/jpeg",
+      "bytes": 160509
+    },
+    {
+      "source": "https://cers2026.s1.matrix-test.com/wp-content/uploads/2026/10/construction-800x450.jpg?ver=1792499905",
+      "local": "/assets/mirror/8e0420281c432a6bef20.jpg",
+      "mime": "image/jpeg",
+      "bytes": 45394
+    }
+  ],
+  "failures": [
+    "Asset 404: https://cers2026.s1.matrix-test.com/wp-content/themes/matrix-starter/assets/images/nav/chevron-right.svg",
+    "Asset 404: https://cers2026.s1.matrix-test.com/wp-content/themes/matrix-starter/assets/images/nav/chevron-left.svg",
+    "Asset 404: https://cers2026.s1.matrix-test.com/wp-content/themes/matrix-starter/assets/images/nav/chevron-down.svg"
+  ]
+}

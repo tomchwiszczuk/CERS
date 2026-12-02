@@ -1,0 +1,99 @@
+/* Additions are confined to fund content. The approved CERS theme is unmodified. */
+.cers-fund-page{font-family:Gotham,Montserrat,'Helvetica Neue',Arial,sans-serif}
+.cers-fund-page [id]{scroll-margin-top:145px}
+.cers-fund-page .fund-inline-icon{width:20px;height:20px;flex-shrink:0}
+.cers-fund-page .fund-hero-actions{display:flex;align-items:center;gap:24px;flex-wrap:wrap;margin-top:24px}
+.cers-fund-page .fund-hero-actions>a{gap:10px}
+.cers-fund-page .fund-hero-performance{color:white;font-size:14px;line-height:20px;font-weight:500;text-decoration:underline;text-underline-offset:5px}
+.cers-fund-page .fund-hero-performance:hover{opacity:.8}
+.cers-fund-page .fund-hero-document{margin-top:12px;color:rgba(255,255,255,.9);font-size:12px;line-height:18px}
+.cers-fund-page .fund-breadcrumb-context{display:none}
+.cers-fund-page .fund-text-download{display:inline-flex;align-items:center;gap:10px;color:#182d84;font-size:14px;line-height:20px;font-weight:500;margin-top:24px;text-decoration:underline;text-underline-offset:4px}
+.cers-fund-page .fund-text-download:hover{color:#0076c0}
+.cers-fund-page .fund-overview-grid{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(300px,1fr);gap:64px;align-items:start}
+.cers-fund-page .fund-central-allocation{margin-top:40px}
+.cers-fund-page .fund-summary{height:auto;color:#34495e;background:#edf7fd;border:0;border-bottom:10px solid #b9d125}
+.cers-fund-page .fund-summary>h3{color:#182d84}
+.cers-fund-page .fund-summary dl{margin:24px 0;padding-bottom:24px;border-bottom:1px solid #cfdeea}
+.cers-fund-page .fund-summary dl>div{display:flex;justify-content:space-between;gap:16px;margin-top:12px;font-size:14px;line-height:20px}
+.cers-fund-page .fund-summary dt{font-weight:400}
+.cers-fund-page .fund-summary dd{font-weight:500;text-align:right}
+.cers-fund-page .fund-risk-panel{background:#f4f7f6;color:#34495e;border-radius:12px;padding:20px 16px 16px;box-shadow:none}
+.cers-fund-page .fund-risk-heading{display:flex;align-items:center;gap:14px;color:#34495e;font-size:14px;line-height:20px}
+.cers-fund-page .fund-risk-icon{width:52px;height:52px;flex-shrink:0;stroke:#258735;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.cers-fund-page .fund-risk-heading h4{font-weight:500}
+.cers-fund-page .fund-risk-heading strong{display:block;font-size:36px;line-height:44px;font-weight:700;margin-top:3px}
+.cers-fund-page .fund-risk-scale{display:flex;justify-content:space-between;gap:7px;list-style:none;padding:0;margin:28px 0 12px}
+.cers-fund-page .fund-risk-scale li{position:relative;display:grid;place-items:center;flex:1;min-width:0;max-width:36px;aspect-ratio:1;border:2px solid transparent;border-radius:50%;background:#242b86;color:#fff;font-size:14px;line-height:20px;font-weight:700;text-shadow:0 1px 1px rgba(0,0,0,.18)}
+.cers-fund-page .fund-risk-scale li:nth-child(2){background:#2d76c3}
+.cers-fund-page .fund-risk-scale li:nth-child(3){background:#60ade3}
+.cers-fund-page .fund-risk-scale li:nth-child(4){background:#f9d624}
+.cers-fund-page .fund-risk-scale li:nth-child(5){background:#e17f35}
+.cers-fund-page .fund-risk-scale li:nth-child(6){background:#ed7d2b}
+.cers-fund-page .fund-risk-scale li:nth-child(7){background:#a9a9a9}
+.cers-fund-page .fund-risk-scale li.selected{border-color:#fff;box-shadow:0 0 0 3px #34495e}
+.cers-fund-page .fund-risk-scale li.selected::before{content:'';position:absolute;top:-17px;left:50%;transform:translateX(-50%);border-left:7px solid transparent;border-right:7px solid transparent;border-top:8px solid #e17f35}
+.cers-fund-page .fund-risk-labels{display:flex;justify-content:space-between;font-size:12px;line-height:18px}
+.cers-fund-page .fund-summary-description{font-size:14px;line-height:20px;margin-top:24px}
+.cers-fund-page .fund-summary-date{font-size:12px;line-height:18px;margin-top:24px;padding-top:16px;border-top:1px solid #cfdeea;color:#5b6b7c}
+.cers-fund-page .fund-performance-panel{padding:56px;background:#182d84;border-radius:8px;border-bottom:10px solid #b9d125;color:#fff}
+.cers-fund-page .fund-performance-panel>h2{margin-bottom:8px;color:#fff}
+.cers-fund-page .fund-performance-panel>h2::before{content:'';display:block;width:60px;height:4px;background:#b9d125;border-radius:2px;margin-bottom:16px}
+.cers-fund-page .fund-performance-subtitle{font-size:14px;line-height:20px}
+.cers-fund-page .fund-return-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:26px 0 24px}
+.cers-fund-page .fund-return-cards article{padding:20px 12px;text-align:center;border:0;border-radius:8px;background:#13246a}
+.cers-fund-page .fund-return-cards h3{font-size:14px;line-height:20px;font-weight:500;color:#fff}
+.cers-fund-page .fund-return-cards p{font-size:30px;line-height:36px;font-weight:700;color:#b9d125;margin-top:6px}
+.cers-fund-page .fund-chart-card{padding:28px;background:#fff;border:1px solid #dce4ec;border-radius:8px;color:#34495e}
+.cers-fund-page .fund-chart-toolbar{display:flex;justify-content:space-between;align-items:center;gap:20px}
+.cers-fund-page .fund-chart-change>p{font-size:14px;line-height:20px;font-weight:500;color:#13246a}
+.cers-fund-page .fund-chart-change>span{display:block;font-size:12px;line-height:18px;margin-top:4px}
+.cers-fund-page .fund-chart-filters{display:flex;gap:2px;border:1px solid #13246a;border-radius:8px;padding:4px}
+.cers-fund-page .fund-chart-filters button{min-width:42px;min-height:36px;padding:6px 8px;border:0;border-radius:5px;background:transparent;font-size:14px;line-height:20px;font-weight:500;color:#13246a;cursor:pointer;transition:background-color .15s,color .15s}
+.cers-fund-page .fund-chart-filters button:hover{background:#e9f3eb}
+.cers-fund-page .fund-chart-filters button[aria-pressed=true]{color:white;background:#258735}
+.cers-fund-page .fund-chart-filters button[aria-pressed=true]:hover{background:#1f722c}
+.cers-fund-page .fund-chart-shell{position:relative;margin-top:20px}
+.cers-fund-page #performance-chart{display:block;width:100%;height:285px;touch-action:pan-y}
+.cers-fund-page #performance-chart text{font-family:Gotham,Montserrat,'Helvetica Neue',Arial,sans-serif;font-size:12px;fill:#34495e}
+.cers-fund-page #performance-chart>line{stroke:#dce4ec}
+.cers-fund-page #performance-chart [data-chart-line]{stroke:#13246a}
+.cers-fund-page #performance-chart #area-fill stop{stop-color:#b9d125;stop-opacity:1}
+.cers-fund-page #performance-chart #chart-crosshair line{stroke:rgba(19,36,106,.55)}
+.cers-fund-page #performance-chart #chart-crosshair circle{fill:#13246a}
+.cers-fund-page .fund-chart-tooltip{position:absolute;z-index:2;pointer-events:none;background:#0d1b51;color:white;border:1px solid #87ceb7;padding:10px 12px;border-radius:4px;font-size:12px;line-height:18px;min-width:140px}
+.cers-fund-page .fund-chart-tooltip strong{display:block}
+.cers-fund-page .fund-chart-foot{display:flex;justify-content:space-between;gap:12px;font-size:12px;line-height:18px;margin-top:8px}
+.cers-fund-page .fund-demo-disclosure{font-size:12px;line-height:18px;border-top:1px solid #e8eef2;padding-top:16px;margin-top:20px}
+.cers-fund-page .fund-demo-disclosure strong{font-weight:500;color:#13246a}
+.cers-fund-page .fund-returns-card{margin-top:24px;padding:0;background:transparent;border:0;border-radius:0}
+.cers-fund-page .fund-returns-card h3{font-size:14px;line-height:20px;font-weight:500;color:#fff;margin-bottom:18px}
+.cers-fund-page .fund-returns-card h3>span{font-weight:400;color:#fff}
+.cers-fund-page .fund-table-scroll{overflow:auto}
+.cers-fund-page table{width:100%;border-collapse:collapse;border:0;min-width:720px;color:#fff;font-size:14px;line-height:20px;text-align:right}
+.cers-fund-page th,.cers-fund-page td{padding:12px 16px;white-space:nowrap;border:0}
+.cers-fund-page th{font-weight:500}.cers-fund-page th:first-child{text-align:left}
+.cers-fund-page thead{background:#13246a;border:0}
+.cers-fund-page tbody,.cers-fund-page tr{border:0}
+.cers-fund-page .fund-performance-panel button:focus-visible,.cers-fund-page .fund-performance-panel [tabindex]:focus-visible{outline:2px solid #b9d125;outline-offset:3px}
+.cers-fund-page .fund-chart-card button:focus-visible,.cers-fund-page .fund-chart-card [tabindex]:focus-visible{outline-color:#0076c0}
+.cers-fund-page .fund-performance-notes{font-size:12px;line-height:18px;margin-top:16px}
+.cers-fund-page .fund-performance-notes p+p{margin-top:8px}
+.cers-fund-page .fund-documents-panel{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:center}
+.cers-fund-page .fund-documents-panel>a{gap:10px;white-space:nowrap}
+.cers-fund-page .fund-document-meta{font-size:14px;line-height:20px;margin-top:20px;color:#34495e}
+.cers-fund-page .fund-card-risk{display:flex;align-items:center;flex-wrap:wrap;gap:8px;font-size:12px;line-height:18px;margin-top:24px;color:#34495e}
+.cers-fund-page .fund-card-risk strong{font-weight:500;color:#182d84}
+.cers-fund-page .fund-risk-dots{display:flex;align-items:center;gap:4px;margin-left:auto}
+.cers-fund-page .fund-risk-dots i{width:7px;height:7px;display:block;border:1px solid #a9a9a9;border-radius:50%}
+.cers-fund-page .fund-risk-dots i.filled{background:#182d84;border-color:#182d84}
+.cers-fund-page .fund-related-date{font-size:12px;line-height:18px;margin-top:24px;color:#34495e}
+.cers-fund-page .fund-important-info{color:#34495e}
+.cers-fund-page .fund-important-info p,.cers-fund-page .fund-important-info li{font-size:14px;line-height:20px}
+.cers-fund-page .fund-important-info ul{padding-left:20px;list-style:disc;margin-top:20px}
+.cers-fund-page .fund-important-info li+li{margin-top:6px}
+.cers-fund-page .fund-sr-only{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+.cers-fund-page a:focus-visible,.cers-fund-page button:focus-visible,.cers-fund-page [tabindex]:focus-visible{outline:2px solid #0076c0;outline-offset:2px}
+@media(max-width:1083px){.cers-fund-page .fund-overview-grid{grid-template-columns:minmax(0,1fr) minmax(320px,1fr);gap:32px}.cers-fund-page .fund-performance-panel{padding:40px}.cers-fund-page .fund-chart-toolbar{display:block}.cers-fund-page .fund-chart-filters{display:inline-flex;margin-top:18px}.cers-fund-page .fund-documents-panel{grid-template-columns:1fr;gap:24px}.cers-fund-page .fund-documents-panel>a{justify-self:start}}
+@media(max-width:767px){.cers-fund-page [id]{scroll-margin-top:110px}.cers-fund-page .fund-overview-grid{grid-template-columns:1fr}.cers-fund-page .fund-summary{max-width:none}.cers-fund-page .fund-performance-panel{padding:32px 24px}.cers-fund-page .fund-return-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.cers-fund-page .fund-chart-card{padding:24px 16px}.cers-fund-page .fund-chart-filters{display:grid;grid-template-columns:repeat(4,1fr);gap:3px}.cers-fund-page .fund-chart-filters button{min-width:0;min-height:44px}.cers-fund-page #performance-chart{height:240px}.cers-fund-page .fund-chart-foot{flex-direction:column;gap:4px}.cers-fund-page .fund-hero-actions{gap:20px}.cers-fund-page .fund-hero-actions>a:first-child{width:100%}.cers-fund-page .fund-chart-change>span{max-width:none}}
+@media(max-width:420px){.cers-fund-page .fund-performance-panel{padding:28px 14px}.cers-fund-page .fund-chart-card{padding:20px 10px}.cers-fund-page .fund-summary dl>div{flex-wrap:wrap;gap:4px}.cers-fund-page .fund-summary dd{text-align:left}.cers-fund-page .fund-documents-panel>a{font-size:14px;padding-left:16px;padding-right:16px;white-space:normal;width:100%}.cers-fund-page .fund-risk-dots{margin-left:4px}}

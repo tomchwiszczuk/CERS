@@ -1,0 +1,20 @@
+/* Optional colour variant: only the performance panel in index2.html. */
+.cers-fund-page .fund-performance-light{background:#edf7fd;color:#34495e;border-bottom:0}
+.cers-fund-page .fund-performance-light>h2{color:#182d84}
+.cers-fund-page .fund-performance-light .fund-return-cards article{background:#fff}
+.cers-fund-page .fund-performance-light .fund-return-cards h3{color:#34495e}
+.cers-fund-page .fund-performance-light .fund-return-cards p{color:#182d84}
+.cers-fund-page .fund-performance-light .fund-returns-card h3,
+.cers-fund-page .fund-performance-light .fund-returns-card h3>span{color:#182d84}
+.cers-fund-page .fund-performance-light table{color:#34495e}
+.cers-fund-page .fund-performance-light thead{background:#182d84;color:#fff}
+.cers-fund-page .fund-performance-light #performance-chart [data-chart-line]{stroke:#182d84}
+.cers-fund-page .fund-performance-light .fund-chart-change>p{color:#182d84}
+.cers-fund-page .fund-performance-light .fund-chart-filters{border-color:#182d84}
+.cers-fund-page .fund-performance-light .fund-chart-filters button{color:#182d84}
+.cers-fund-page .fund-performance-light .fund-chart-filters button[aria-pressed=true]{color:#fff}
+.cers-fund-page .fund-performance-light .fund-chart-tooltip{background:#182d84;border-color:#b9d125}
+.cers-fund-page .fund-performance-light #performance-chart #chart-crosshair circle{fill:#182d84}
+.cers-fund-page .fund-performance-light #performance-chart #chart-crosshair line{stroke:#182d84;stroke-opacity:.55}
+.cers-fund-page .fund-performance-light button:focus-visible,
+.cers-fund-page .fund-performance-light [tabindex]:focus-visible{outline-color:#0076c0}

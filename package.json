@@ -1,0 +1,13 @@
+{
+  "name": "cers-multi-asset-fund",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CERS Multi Asset Fund client preview with local brand assets and PDF factsheets.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs",
+    "test": "node --test scripts/chart.test.mjs"
+  }
+}

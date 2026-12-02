@@ -1,0 +1,15 @@
+node_modules/
+qa/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+
+# Licensed Gotham font files: never commit (public repo)
+src/assets/mirror/9eb7efb4063de7839571.ttf
+src/assets/mirror/87fd267819da8cf3f94d.ttf
+src/assets/mirror/6341de7654204cc29538.ttf
+dist/assets/mirror/9eb7efb4063de7839571.ttf
+dist/assets/mirror/87fd267819da8cf3f94d.ttf
+dist/assets/mirror/6341de7654204cc29538.ttf

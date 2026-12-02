@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 109.6 109.6">
+  <!-- Generator: Adobe Illustrator 30.8.2, SVG Export Plug-In . SVG Version: 2.1.4 Build 7)  -->
+  <defs>
+    <style>
+      .st0 {
+        stroke-width: 4.5px;
+      }
+
+      .st0, .st1 {
+        fill: none;
+        stroke: #182d84;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .st1 {
+        stroke-width: 4px;
+      }
+    </style>
+  </defs>
+  <circle class="st1" cx="55" cy="55" r="52"/>
+  <g>
+    <path class="st0" d="M66.3,33.1h20"/>
+    <path class="st0" d="M76.3,23.1v20"/>
+  </g>
+  <g>
+    <circle class="st1" cx="46.3" cy="41.7" r="10.9"/>
+    <path class="st1" d="M26.3,78.5c1.8-12.3,9.1-19.2,20-19.2s18.2,6.9,20,19.2H26.3Z"/>
+  </g>
+</svg>

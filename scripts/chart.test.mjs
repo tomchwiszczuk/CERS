@@ -1,0 +1,7 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {createDemoSeries,selectPeriod,startOfPeriod,plotGeometry,periods} from '../dist/chart-model.js';
+const series=createDemoSeries();
+test('every period has dated, finite, rebased points and a return derived from its endpoints',()=>{for(const period of periods){const result=selectPeriod(series,period);assert.ok(result.points.length>=28,period);assert.equal(result.points[0].value,100);assert.ok(Math.abs(result.change-(result.points.at(-1).value-100))<1e-10);assert.ok(result.points.every(p=>Number.isFinite(p.value)&&p.value>0));assert.equal(result.points.at(-1).date,Date.UTC(2026,5,30));const geometry=plotGeometry(result.points,330,240);assert.ok(!/NaN|Infinity/.test(geometry.line));assert.ok(geometry.ticks.length>=2);}});
+test('calendar periods clamp month ends and YTD starts at the preceding year end',()=>{assert.equal(startOfPeriod(Date.UTC(2026,2,31),'1M'),Date.UTC(2026,1,28));assert.equal(startOfPeriod(Date.UTC(2024,2,31),'1M'),Date.UTC(2024,1,29));assert.equal(startOfPeriod(Date.UTC(2026,5,30),'YTD'),Date.UTC(2025,11,31));});
+test('period filters change the range; Max includes the launch date',()=>{assert.equal(selectPeriod(series,'Max').points[0].date,Date.UTC(2012,0,13));assert.equal(selectPeriod(series,'5Y').points[0].date,Date.UTC(2021,5,30));assert.ok(selectPeriod(series,'1M').points.length<selectPeriod(series,'3M').points.length);assert.throws(()=>startOfPeriod(Date.now(),'invalid'));});
