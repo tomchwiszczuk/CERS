@@ -79,8 +79,12 @@ The static copy comes from the client's *Fund Pages example* document. The figur
 
 - Breadcrumbs and some links point to absolute staging URLs (`cers2026.s1.matrix-test.com`). Switch them to CMS permalinks.
 - Several staging pages linked from the shell return 404 or are empty: `/investments/fund-performance/`, fund detail pages, and parts of Members and Pensioners.
-- `_headers` (noindex) only applies on Netlify or Cloudflare Pages. GitHub Pages ignores it; only `robots.txt` applies there.
+- `_headers` (noindex) applies on Netlify and Cloudflare Pages. GitHub Pages ignores it; only `robots.txt` applies there.
 - The asset-split, manager-split and lifestyle-strategy downloads from the first Claude mock-up aren't in this build. Add them if the client asks for them.
+
+## Netlify preview
+
+`netlify.toml` tells Netlify to run `npm run build` and publish `dist/` as the site root. Use the root URL (`https://<site>.netlify.app/`, plus `/index2.html` for variant B). Don't use `/dist/index.html`: the page uses root-relative paths (`/assets/...`, `/fund-page.js`), which only resolve when `dist/` is the site root. The `_headers` noindex rules apply on Netlify.
 
 ## Optional: GitHub Pages preview
 

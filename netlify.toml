@@ -1,0 +1,8 @@
+# Netlify: build the site and serve the built folder as the site root,
+# so root-relative paths like /assets/... and /fund-page.js resolve.
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "24"
