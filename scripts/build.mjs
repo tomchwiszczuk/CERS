@@ -27,8 +27,8 @@ hero=hero.replace(/(<ol[^>]*>)[\s\S]*?(<\/ol>)/,`$1<li class="inline-flex items-
 hero=hero.replace(/(<\/p>\s*)(<\/div>\s*<\/div>\s*<\/section>)/,`$1<div class="fund-hero-actions"><a class="${button}" href="${href}" download>${downloadIcon}<span>Download factsheet</span></a><a class="fund-hero-performance" href="#performance">View fund performance</a></div><p class="fund-hero-document">${fund.factsheet.period} · PDF · ${Math.round(fund.factsheet.bytes/1024)} KB</p>$2`);
 
 const icons={
-  equity:'<path d="M26 77h56M31 70V55h10v15M49 70V44h10v26M67 70V32h10v38M28 42l18-15 13 8 19-16M68 19h10v10"/>',
-  property:'<path d="M22 78h65M27 78V46l23-18 23 18v32M50 28v-8h27v58M36 58h9v10h-9zM55 58h9v20h-9M60 31h7M78 40h6v38M78 52h6M78 64h6"/>',
+  equity:'<g stroke-width="3.2"><path d="M26 81h57M31 73V61h10v12M49 73V51h10v22M67 73V41h10v32M28 47l16-13 12 8 23-18M69 24h10v10"/></g>',
+  property:'<g stroke-width="3.2"><path d="M25 78V49l22-18 22 18v29zM61 35V23h20v55H69M71 34h4M73 53h3M73 65h3M52 78V58h9v20"/><rect x="34" y="56" width="9" height="9"/></g>',
   alternative:'<rect x="27" y="27" width="19" height="19" rx="2"/><circle cx="70" cy="36" r="11"/><path d="m25 79 12-22 12 22zM60 62l12-6 12 6v14l-12 6-12-6zM60 62l12 7 12-7M72 69v13"/>',
   bond:'<path d="M30 22h45v47H57M30 22v62h27M40 34h25M40 44h25M40 54h14"/><circle cx="68" cy="70" r="12"/><path d="m60 79-2 12 10-5 10 5-2-12M63 70l4 4 7-8"/>',
   cash:'<ellipse cx="43" cy="35" rx="20" ry="8"/><path d="M23 35v30c0 4 9 8 20 8M23 45c0 4 9 8 20 8M23 55c0 4 9 8 20 8M63 35v9"/><circle cx="66" cy="65" r="20"/><path d="M73 54c-10-8-20 1-20 11s10 19 20 11M49 61h18M49 69h18"/>',
