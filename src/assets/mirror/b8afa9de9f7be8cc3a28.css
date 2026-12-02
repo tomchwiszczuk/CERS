@@ -1,25 +1,40 @@
 @import url(/assets/mirror/ab495662f6f591c13c78.css);
+/* Gotham is licensed and not in this public repo. These faces stand in for it:
+   Montserrat (SIL OFL) static instances, lightened to match Gotham's stroke weight.
+   To use real Gotham locally, see DEVELOPER-NOTES.md. */
 @font-face {
   font-family: 'Gotham';
-  src: url(/assets/mirror/9eb7efb4063de7839571.ttf) format('truetype');
+  src: url(/assets/gotham-fallback/montserrat-as-gotham-400.woff2) format('woff2');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
+  size-adjust: 97%;
 }
 @font-face {
   font-family: 'Gotham';
-  src: url(/assets/mirror/87fd267819da8cf3f94d.ttf) format('truetype');
+  src: url(/assets/gotham-fallback/montserrat-as-gotham-500.woff2) format('woff2');
   font-weight: 500;
   font-style: normal;
   font-display: swap;
+  size-adjust: 97%;
 }
 @font-face {
   font-family: 'Gotham';
-  src: url(/assets/mirror/6341de7654204cc29538.ttf) format('truetype');
+  src: url(/assets/gotham-fallback/montserrat-as-gotham-600.woff2) format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  size-adjust: 97%;
+}
+@font-face {
+  font-family: 'Gotham';
+  src: url(/assets/gotham-fallback/montserrat-as-gotham-700.woff2) format('woff2');
   font-weight: 700;
   font-style: normal;
   font-display: swap;
+  size-adjust: 97%;
 }
+
 
 .cers-euro {
   font-family: Arial, Helvetica, sans-serif;

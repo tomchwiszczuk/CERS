@@ -37,8 +37,9 @@ Use a local server, not `file://`, because the page uses ES modules and root-rel
 
 This repository is public, so the three Gotham `.ttf` files (weights 400, 500 and 700) were **not committed**. Gotham is a commercial font and its licence doesn't allow redistributing the files.
 
-- The `@font-face` rules for Gotham are still in `src/assets/mirror/b8afa9de9f7be8cc3a28.css`, so the browser logs 3 × 404 and falls back to **Montserrat**, which the site already loads. Layout is unaffected, but letterforms differ slightly from staging.
-- To get pixel-accurate output locally, copy the licensed files from the staging theme into `src/assets/mirror/` using the filenames in `reference/mirror-assets.json`. They're already in `.gitignore`, so they won't be committed by accident.
+- Instead, the `'Gotham'` `@font-face` rules in `src/assets/mirror/b8afa9de9f7be8cc3a28.css` point to **static Montserrat instances** in `src/assets/gotham-fallback/`. Montserrat is SIL OFL, so redistribution is allowed. These are lighter than standard Montserrat, which looks noticeably heavier than Gotham at the same weight. The weights are mapped Gotham 400/500/600/700 → Montserrat wght 360/450/560/670, with `size-adjust: 97%`. Only the Latin subset is included; other characters fall back to regular Montserrat.
+- The instances were generated from the site's own Montserrat variable font (`3dac51d0c0ab812ae36e.woff2`) with `fontTools.varLib.instancer`. To tweak the weights, regenerate them with different `wght` values.
+- To use **real Gotham** locally, put the licensed files back in `src/assets/gotham-fallback/` (or point the four `@font-face` URLs at them). **Don't commit them.** The original filenames from staging are listed in `reference/mirror-assets.json` and are in `.gitignore`.
 - Font Awesome (free licence) is still included.
 
 ## Page structure (top to bottom)
